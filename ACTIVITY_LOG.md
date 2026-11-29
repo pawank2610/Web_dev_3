@@ -6,3 +6,4 @@
 
 ### 2026-11-29
 - Reviewed `$match`, `$group`, and `$project` click analytics pipelines.
+- Audited role-based access control checks for admin endpoints.
