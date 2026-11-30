@@ -10,3 +10,4 @@
 
 ### 2026-11-30
 - Standardized 401, 403, 404, and 410 Gone responses across routes.
+- Documented dynamic QR generation and static fallback configuration.
