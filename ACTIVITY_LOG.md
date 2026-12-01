@@ -11,3 +11,6 @@
 ### 2026-11-30
 - Standardized 401, 403, 404, and 410 Gone responses across routes.
 - Documented dynamic QR generation and static fallback configuration.
+
+### 2026-12-01
+- Added revision notes on Node.js `EventEmitter` and real-time WebSockets.
