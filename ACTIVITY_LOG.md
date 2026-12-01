@@ -14,3 +14,4 @@
 
 ### 2026-12-01
 - Added revision notes on Node.js `EventEmitter` and real-time WebSockets.
+- Reviewed unique index constraints on `shortCode` and `email`.
