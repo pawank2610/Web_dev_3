@@ -18,3 +18,4 @@
 
 ### 2026-12-02
 - Documented PUT vs PATCH semantics and MVC controller patterns.
+- Reviewed `pre('save')` password hashing hooks and salt rounds.
