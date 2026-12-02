@@ -15,3 +15,6 @@
 ### 2026-12-01
 - Added revision notes on Node.js `EventEmitter` and real-time WebSockets.
 - Reviewed unique index constraints on `shortCode` and `email`.
+
+### 2026-12-02
+- Documented PUT vs PATCH semantics and MVC controller patterns.
