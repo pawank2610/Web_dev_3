@@ -19,3 +19,6 @@
 ### 2026-12-02
 - Documented PUT vs PATCH semantics and MVC controller patterns.
 - Reviewed `pre('save')` password hashing hooks and salt rounds.
+
+### 2026-12-03
+- Summarized `process.nextTick()`, `setImmediate()`, and libuv thread pool.
