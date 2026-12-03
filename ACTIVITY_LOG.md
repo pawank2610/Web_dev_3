@@ -22,3 +22,4 @@
 
 ### 2026-12-03
 - Summarized `process.nextTick()`, `setImmediate()`, and libuv thread pool.
+- Checked compound index usage for user link listing queries.
